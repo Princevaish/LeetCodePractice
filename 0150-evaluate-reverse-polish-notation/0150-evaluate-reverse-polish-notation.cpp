@@ -1,59 +1,32 @@
+
 class Solution {
 public:
     int evalRPN(vector<string>& tokens) {
-        stack<string> st;
-        for(int i=0;i<tokens.size();i++)
-        {
-            if(tokens[i]!="+" && tokens[i]!="-" && tokens[i]!="*" &&
-            tokens[i]!="/"){
-                st.push(tokens[i]);
+
+        stack<int> st;
+
+        for (const string& s : tokens) {
+
+            if (s == "+" || s == "-" ||
+                s == "*" || s == "/") {
+
+                int b = st.top();
+                st.pop();
+
+                int a = st.top();
+                st.pop();
+
+                if (s == "+") st.push(a + b);
+                else if (s == "-") st.push(a - b);
+                else if (s == "*") st.push(a * b);
+                else st.push(a / b);
+
             }
-            if(tokens[i]== "+"){
-                if(!st.empty())
-                {
-                    int secondEle=stoi(st.top());
-                    st.pop();
-                    int firstEle=stoi(st.top());
-                    st.pop();
-                    int answer = firstEle + secondEle;
-                    st.push(to_string(answer));
-                }
-            }
-            if(tokens[i]== "-"){
-                if(!st.empty())
-                {
-                    int secondEle=stoi(st.top());
-                    st.pop();
-                    int firstEle=stoi(st.top());
-                    st.pop();
-                    int answer = firstEle - secondEle;
-                    st.push(to_string(answer));
-                }
-            }
-            if(tokens[i] == "*"){
-                if(!st.empty())
-                {
-                    int secondEle=stoi(st.top());
-                    st.pop();
-                    int firstEle=stoi(st.top());
-                    st.pop();
-                    int answer = firstEle * secondEle;
-                    st.push(to_string(answer));
-                }
-            }
-            if(tokens[i] == "/"){
-                if(!st.empty())
-                {
-                    int secondEle=stoi(st.top());
-                    st.pop();
-                    int firstEle=stoi(st.top());
-                    st.pop();
-                    int answer = firstEle / secondEle;
-                    st.push(to_string(answer));
-                }
+            else {
+                st.push(stoi(s));
             }
         }
-      return stoi(st.top());  
-    }
 
+        return st.top();
+    }
 };
