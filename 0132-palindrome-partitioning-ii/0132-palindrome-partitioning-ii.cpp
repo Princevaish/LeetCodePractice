@@ -1,44 +1,48 @@
 class Solution {
-   
-    bool pal[2001][2001];
-
 public:
-    
 
-    int minCut(string s) {
-        int n = s.size();
-        memset(pal, false, sizeof(pal));
+    static int dp[2001][2001];
 
-        for (int i = n - 1; i >= 0; i--) {
-            for (int j = i; j < n; j++) {
-                if (s[i] == s[j]) {
-                    if (j - i <= 2) {
-                        pal[i][j] = true;
-                    } else {
-                        pal[i][j] = pal[i + 1][j - 1];
-                    }
-                }
-            }
+    bool isPalindrome(string &s, int i, int j) {
+        while (i < j) {
+            if (s[i] != s[j])
+                return false;
+
+            i++;
+            j--;
         }
-
-        vector<int> cut(n);
-        for (int i = 0; i < n; i++) {
-            if (pal[0][i]) {
-                cut[i] = 0;
-                continue;
-            }
-            int mn = INT_MAX;
-
-            for (int k = 0; k < i; k++) {
-                if (pal[k + 1][i]) {
-                    mn = min(mn, cut[k] + 1);
-                }
-            }
-            cut[i] = mn;
-        }
-        return cut[n - 1];
+        return true;
     }
 
-    
+    int solve(string &s, int i, int j) {
 
+        if (i >= j || isPalindrome(s, i, j))
+            return 0;
+
+        if (dp[i][j] != -1)
+            return dp[i][j];
+
+        int mn = INT_MAX;
+
+        for (int k = i; k < j; k++) {
+
+            if (isPalindrome(s, i, k)) {
+                int temp = 1 + solve(s, k + 1, j);
+                mn = min(mn, temp);
+            }
+        }
+
+        return dp[i][j] = mn;
+    }
+
+    int minCut(string s) {
+
+        memset(dp, -1, sizeof(dp));
+
+        int n = s.size();
+
+        return solve(s, 0, n - 1);
+    }
 };
+
+int Solution::dp[2001][2001];
