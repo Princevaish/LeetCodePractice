@@ -1,9 +1,9 @@
-
 class Solution {
 public:
 
-    bool isPalindrome(string &s, int i, int j) {
+    static int dp[2001][2001];
 
+    bool isPalindrome(string &s, int i, int j) {
         while (i < j) {
             if (s[i] != s[j])
                 return false;
@@ -11,12 +11,10 @@ public:
             i++;
             j--;
         }
-
         return true;
     }
 
-    int solve(string &s, int i, int j,
-              vector<vector<int>>& dp) {
+    int solve(string &s, int i, int j) {
 
         if (i >= j || isPalindrome(s, i, j))
             return 0;
@@ -28,11 +26,8 @@ public:
 
         for (int k = i; k < j; k++) {
 
-            // Only partition when left part is palindrome
             if (isPalindrome(s, i, k)) {
-
-                int temp = 1 + solve(s, k + 1, j, dp);
-
+                int temp = 1 + solve(s, k + 1, j);
                 mn = min(mn, temp);
             }
         }
@@ -42,12 +37,12 @@ public:
 
     int minCut(string s) {
 
+        memset(dp, -1, sizeof(dp));
+
         int n = s.size();
 
-        vector<vector<int>> dp(
-            n, vector<int>(n, -1)
-        );
-
-        return solve(s, 0, n - 1, dp);
+        return solve(s, 0, n - 1);
     }
 };
+
+int Solution::dp[2001][2001];
