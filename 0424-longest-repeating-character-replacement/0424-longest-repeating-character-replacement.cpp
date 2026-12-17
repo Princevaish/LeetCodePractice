@@ -8,10 +8,7 @@ public:
            unordered_map<char,int> mp;
         while(j<s.size()){
            mp[s[j]]++;
-           for(auto it:mp)
-           {
-            maxfreq=max(maxfreq,it.second);
-           }
+           maxfreq=max(maxfreq,mp[s[j]]);
            while((j-i+1 )- maxfreq > k)
            {
             mp[s[i]]--;
