@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Princevaish/LeetCodePractice/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Princevaish/LeetCodePractice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Princevaish/LeetCodePractice/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/Princevaish/LeetCodePractice/tree/master/0155-min-stack) |
 | [0402-remove-k-digits](https://github.com/Princevaish/LeetCodePractice/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Princevaish/LeetCodePractice/tree/master/0496-next-greater-element-i) |
 ## Dynamic Programming
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Princevaish/LeetCodePractice/tree/master/0155-min-stack) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Princevaish/LeetCodePractice/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0303-range-sum-query-immutable](https://github.com/Princevaish/LeetCodePractice/tree/master/0303-range-sum-query-immutable) |
 ## Monotonic Stack
