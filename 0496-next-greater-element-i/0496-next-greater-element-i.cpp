@@ -1,31 +1,40 @@
+
 class Solution {
 public:
     vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {
-        unordered_map<int, int> nge;  // Map from number to its next greater element
-        stack<int> s;
 
-        // Traverse nums2 in reverse to build the NGE map
-        for (int i = nums2.size() - 1; i >= 0; --i) {
-            int num = nums2[i];
-            
-            // Pop smaller elements from the stack
-            while (!s.empty() && s.top() <= num) {
-                s.pop();
+        int n = nums1.size();
+        int m = nums2.size();
+
+        vector<int> ans;
+        unordered_map<int,int> mp;
+
+        for(int i = 0; i < m; i++)
+        {
+            mp[nums2[i]] = i;
+        }
+
+        for(int i = 0; i < n; i++)
+        {
+            int index = mp.find(nums1[i])->second;
+            bool found = false;
+
+            for(int j = index + 1; j < m; j++)
+            {
+                if(nums2[j] > nums2[index])
+                {
+                    ans.push_back(nums2[j]);
+                    found = true;
+                    break;
+                }
             }
 
-            // If stack is not empty, the top is the next greater element
-            nge[num] = s.empty() ? -1 : s.top();
-
-            // Push current element to stack
-            s.push(num);
+            if(!found)
+            {
+                ans.push_back(-1);
+            }
         }
 
-        // Prepare the result for nums1 using the map
-        vector<int> result;
-        for (int num : nums1) {
-            result.push_back(nge[num]);
-        }
-
-        return result;
+        return ans;
     }
 };
