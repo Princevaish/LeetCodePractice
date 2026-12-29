@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/Princevaish/LeetCodePractice/tree/master/0583-delete-operation-for-two-strings) |
 | [0796-rotate-string](https://github.com/Princevaish/LeetCodePractice/tree/master/0796-rotate-string) |
 | [0819-most-common-word](https://github.com/Princevaish/LeetCodePractice/tree/master/0819-most-common-word) |
+| [0844-backspace-string-compare](https://github.com/Princevaish/LeetCodePractice/tree/master/0844-backspace-string-compare) |
 | [1092-shortest-common-supersequence](https://github.com/Princevaish/LeetCodePractice/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Princevaish/LeetCodePractice/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Princevaish/LeetCodePractice/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Princevaish/LeetCodePractice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Princevaish/LeetCodePractice/tree/master/0189-rotate-array) |
 | [0567-permutation-in-string](https://github.com/Princevaish/LeetCodePractice/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/Princevaish/LeetCodePractice/tree/master/0844-backspace-string-compare) |
 ## Backtracking
 |  |
 | ------- |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/Princevaish/LeetCodePractice/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Princevaish/LeetCodePractice/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Princevaish/LeetCodePractice/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/Princevaish/LeetCodePractice/tree/master/0844-backspace-string-compare) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -455,5 +458,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/Princevaish/LeetCodePractice/tree/master/0844-backspace-string-compare) |
 | [2295-replace-elements-in-an-array](https://github.com/Princevaish/LeetCodePractice/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
