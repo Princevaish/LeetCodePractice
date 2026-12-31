@@ -419,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Princevaish/LeetCodePractice/tree/master/0155-min-stack) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Princevaish/LeetCodePractice/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0303-range-sum-query-immutable](https://github.com/Princevaish/LeetCodePractice/tree/master/0303-range-sum-query-immutable) |
+| [0933-number-of-recent-calls](https://github.com/Princevaish/LeetCodePractice/tree/master/0933-number-of-recent-calls) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -464,4 +465,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0844-backspace-string-compare](https://github.com/Princevaish/LeetCodePractice/tree/master/0844-backspace-string-compare) |
 | [2295-replace-elements-in-an-array](https://github.com/Princevaish/LeetCodePractice/tree/master/2295-replace-elements-in-an-array) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Princevaish/LeetCodePractice/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Princevaish/LeetCodePractice/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
